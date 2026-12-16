@@ -1,0 +1,16 @@
+# 微信通道插件：把 iLink Bot 的长轮询挂进 DSH 宿主进程。
+# 关闭：把 disabled 改成 true；彻底移除：删掉本包并在 profile 的
+# cordis.patch.yml 里去掉插入的 dsh-wechat 行。
+- insert:
+    - id: dsh-wechat
+      name: 'dsh-wechat'
+      config:
+        enabled: true
+        dataDir: ''
+        cwd: ''
+        agentPreset: ''
+        sourceTag: '[via WeChat]'
+        attachWorkspace: true
+        showContextPercent: true
+        turnTimeoutMs: 900000
+        progressAfterMs: 20000
